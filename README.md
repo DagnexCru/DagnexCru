@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🚀 DAGNEW MEKASHA
+#  DAGNEW MEKASHA
 ### *Full-Stack Developer & Machine Learning Practitioner*
 
 <br/>
