@@ -80,20 +80,10 @@ I am **Dagnew Mekasha**, a software developer and CS undergraduate based in **Ha
 
 ---
 
-## 📊 METRICS & STATS
+## 📊 MOST USED LANGUAGES & ACTIVITY
 
 <div align="center">
-<div align="center">
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img height="195" src="https://demolab.com" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img height="195" src="https://vercel.app" />
-    </td>
-  </tr>
-</table>
-
+  <img src="https://githubusercontent.com" alt="Contribution Snake" width="100%" />
+  <br/><br/>
+  <img src="https://githubusercontent.com" alt="Most Used Languages" width="480" />
 </div>
