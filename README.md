@@ -83,11 +83,12 @@ I am **Dagnew Mekasha**, a software developer and CS undergraduate based in **Ha
 ## 📊 METRICS & STATS
 
 <div align="center">
+<div align="center">
 
 <table>
   <tr>
     <td width="50%" align="center" valign="middle">
-      <img height="195" src="https://herokuapp.com" />
+      <img height="195" src="https://demolab.com" />
     </td>
     <td width="50%" align="center" valign="middle">
       <img height="195" src="https://vercel.app" />
