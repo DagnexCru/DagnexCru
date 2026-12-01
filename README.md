@@ -83,7 +83,8 @@ I am **Dagnew Mekasha**, a software developer and CS undergraduate based in **Ha
 ## 📊 MOST USED LANGUAGES & ACTIVITY
 
 <div align="center">
-  <img src="https://githubusercontent.com" alt="Contribution Snake" width="100%" />
+  <img src="https://vercel.app" alt="Contribution Activity Graph" width="100%" />
   <br/><br/>
-  <img src="https://githubusercontent.com" alt="Most Used Languages" width="480" />
+  <img src="https://vercel.app" height="195" />
+  <img src="https://vercel.app" height="195" />
 </div>
