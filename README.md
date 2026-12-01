@@ -6,13 +6,13 @@
 <br/>
 
 <a href="mailto:dagnew19211921@gmail.com">
-  <img src="https://img.shields.io/badge/-Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="42" />
+  <img src="https://shields.io" height="42" />
 </a>
-<a href="https://t.me/DagnexCru">
-  <img src="https://img.shields.io/badge/-Chat_on_Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" height="42" />
+<a href="https://t.me">
+  <img src="https://shields.io" height="42" />
 </a>
-<a href="https://www.linkedin.com/in/dagnew-mekasha-2637a139">
-  <img src="https://img.shields.io/badge/-LinkedIn_Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="42" />
+<a href="https://linkedin.com">
+  <img src="https://shields.io" height="42" />
 </a>
 
 <br/><br/>
@@ -25,44 +25,44 @@
 
 ### 🎨 Frontend Technologies
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="60" height="60"/>
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>
 </div>
 
 <br/>
 
 ### ⚙️ Backend & Database Technologies
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="60" height="60"/>
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>
 </div>
 
 <br/>
 
 ### 🤖 Machine Learning & Tools
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="60" height="60"/>
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://jsdelivr.net" width="60" height="60"/>
 </div>
 
 ---
@@ -80,11 +80,19 @@ I am **Dagnew Mekasha**, a software developer and CS undergraduate based in **Ha
 
 ---
 
-## 📊 MOST USED LANGUAGES & ACTIVITY
+## 📊 MOST USED LANGUAGES & FOCUS
 
 <div align="center">
-  <img src="https://vercel.app" alt="Contribution Activity Graph" width="100%" />
-  <br/><br/>
-  <img src="https://vercel.app" height="195" />
-  <img src="https://vercel.app" height="195" />
+
+<img src="https://demolab.com" alt="Animated Languages" />
+
+<br/><br/>
+
+<img src="https://shields.io" height="36" />&nbsp;
+<img src="https://shields.io" height="36" />&nbsp;
+<img src="https://shields.io" height="36" />&nbsp;
+<img src="https://shields.io" height="36" />&nbsp;
+<img src="https://shields.io" height="36" />&nbsp;
+<img src="https://shields.io" height="36" />
+
 </div>
